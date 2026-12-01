@@ -1,67 +1,67 @@
 {
   "alert": {
     "changes": [],
-    "previous_as_of": "2026-11-26",
+    "previous_as_of": "2026-11-27",
     "previous_overall_state": "GREEN",
     "reason": "NO_MATERIAL_ESCALATION",
     "required": false
   },
-  "as_of": "2026-11-27",
+  "as_of": "2026-12-01",
   "curve": {
-    "change_20d_10y_percent": -0.2,
-    "change_20d_3m_percent": 0.16,
-    "change_20d_spread_percent": -0.28,
-    "observation_date": "2026-11-27",
+    "change_20d_10y_percent": -0.04,
+    "change_20d_3m_percent": 0.17,
+    "change_20d_spread_percent": -0.19,
+    "observation_date": "2026-11-30",
     "pattern": "FLATTENING",
-    "spread_percent": 0.59
+    "spread_percent": 0.61
   },
   "data_quality": {
     "BAA10Y": {
-      "age_days": 3,
+      "age_days": 4,
       "coverage_note": null,
-      "last_observation": "2026-11-24",
+      "last_observation": "2026-11-27",
       "max_age_days": 7,
-      "payload_sha256": "7c7667d4324d3fa94a3c97513aed8884f9885ccc7ee607eeb00f02695fe2bec3",
+      "payload_sha256": "b9eedbb9f08924ee4b5be5d4115d73a934a0b33484311ba9c94f25271b31189e",
       "release_date": null,
       "retrieval_error": null,
       "retrieval_status": "LIVE",
       "status": "FRESH"
     },
     "BAMLH0A0HYM2": {
-      "age_days": 1,
+      "age_days": 4,
       "coverage_note": "FRED redistribution currently exposes a limited trailing history; not relied upon for long-history validation.",
-      "last_observation": "2026-11-26",
+      "last_observation": "2026-11-27",
       "max_age_days": 7,
-      "payload_sha256": "b1fafafc964ebb085c8728056e36b2fb95ca2b40e5bdb1d0f08182ba8fb2172b",
+      "payload_sha256": "d1f0cfe9ba8043160a28bcad1f3b76feb290932dcc718a37ac4c702fbac0ab85",
       "release_date": null,
       "retrieval_error": null,
       "retrieval_status": "LIVE",
       "status": "FRESH"
     },
     "CCSA": {
-      "age_days": 13,
+      "age_days": 17,
       "coverage_note": null,
       "last_observation": "2026-11-14",
       "max_age_days": 21,
-      "payload_sha256": "77c5d2481966d7f293a8e5b4084bd157963d4eb4fc514e2d74b359ce2d5cd315",
+      "payload_sha256": "daf9d228ba937c449a5df694f7504c67a5665b61dde5a2ce62f9c042a7022121",
       "release_date": null,
       "retrieval_error": null,
       "retrieval_status": "LIVE",
       "status": "FRESH"
     },
     "CFNAIMA3": {
-      "age_days": 57,
+      "age_days": 61,
       "coverage_note": null,
       "last_observation": "2026-10-01",
       "max_age_days": 85,
-      "payload_sha256": "849b9732df24c8370db85c6001ab16e72843c278ee7f656fd80293d069222696",
+      "payload_sha256": "83aa73f3e507bb2c30f5d9c9943bdf55d3f2bc29d8214d453453e7fc20ccebd3",
       "release_date": null,
       "retrieval_error": null,
       "retrieval_status": "LIVE",
       "status": "FRESH"
     },
     "CMRMTSPL": {
-      "age_days": 87,
+      "age_days": 91,
       "coverage_note": null,
       "last_observation": "2026-09-01",
       "max_age_days": 120,
@@ -72,7 +72,7 @@
       "status": "FRESH"
     },
     "DCOILWTICO": {
-      "age_days": 3,
+      "age_days": 7,
       "coverage_note": null,
       "last_observation": "2026-11-24",
       "max_age_days": 10,
@@ -83,106 +83,106 @@
       "status": "FRESH"
     },
     "DFII10": {
-      "age_days": 2,
+      "age_days": 4,
       "coverage_note": null,
-      "last_observation": "2026-11-25",
+      "last_observation": "2026-11-27",
       "max_age_days": 7,
-      "payload_sha256": "fcb362ee178b8187fdc9a0de57b046014c1c8e1f54a6f7660ef3d91a6865445f",
+      "payload_sha256": "0c724ce8a5960cb581847edaa32f07aecf96377b994aaa15135ade80ab91efd2",
       "release_date": null,
       "retrieval_error": null,
       "retrieval_status": "LIVE",
       "status": "FRESH"
     },
     "DGS10": {
-      "age_days": 2,
+      "age_days": 4,
       "coverage_note": null,
-      "last_observation": "2026-11-25",
+      "last_observation": "2026-11-27",
       "max_age_days": 7,
-      "payload_sha256": "4a8d87c6bba3c468c436de837329668a4c189d392d85322c54d324bfab3a8398",
+      "payload_sha256": "95babb76e82ca029100dd5c0094d896fb90295d2eb3a3c30d4ddaab56e211c9d",
       "release_date": null,
       "retrieval_error": null,
       "retrieval_status": "LIVE",
       "status": "FRESH"
     },
     "DGS3MO": {
-      "age_days": 2,
+      "age_days": 4,
       "coverage_note": null,
-      "last_observation": "2026-11-25",
+      "last_observation": "2026-11-27",
       "max_age_days": 7,
-      "payload_sha256": "5b19ecf4ffa7bdc7a95d246d91eb6ac516ed61b0c76b456f40a77e9c2a8905eb",
+      "payload_sha256": "0ec3d86b1243e479369454a4a5ff461628b3dd9051ba8e1196976d8f67ef4e2d",
       "release_date": null,
       "retrieval_error": null,
       "retrieval_status": "LIVE",
       "status": "FRESH"
     },
     "DRCRELEXFACBS": {
-      "age_days": 240,
+      "age_days": 244,
       "coverage_note": null,
       "last_observation": "2026-04-01",
       "max_age_days": 190,
-      "payload_sha256": "c68c5675b45a8565a6ac8139f43a8993fc31a2e5311fb15b8998bd9b92a2be83",
+      "payload_sha256": "f91184792ced399b8d013360fad1054c3943f316a014de5704809d40eca72230",
       "release_date": null,
       "retrieval_error": null,
       "retrieval_status": "LIVE",
       "status": "STALE_OR_MISSING"
     },
     "HOUST": {
-      "age_days": 57,
+      "age_days": 61,
       "coverage_note": null,
       "last_observation": "2026-10-01",
       "max_age_days": 85,
-      "payload_sha256": "4538dcbd6d33b9b0c42f03724cfd4275854a7bcb11fa6993cc3ae2e8e75dd1d3",
+      "payload_sha256": "de67c288291ec20b790f8e23ed3f044273a453f8ef7e9f6d2a82990e8e31e670",
       "release_date": null,
       "retrieval_error": null,
       "retrieval_status": "LIVE",
       "status": "FRESH"
     },
     "IC4WSA": {
-      "age_days": 6,
+      "age_days": 10,
       "coverage_note": null,
       "last_observation": "2026-11-21",
       "max_age_days": 14,
-      "payload_sha256": "f477b7d147dc3c847c5f514454b6a52bf96b8464a4b4b908fc4eff52b0d672e6",
+      "payload_sha256": "ff771ccba0c85723e7f675b9aa3d3e33de5ec587709820985d4488af604dfdf5",
       "release_date": null,
       "retrieval_error": null,
       "retrieval_status": "LIVE",
       "status": "FRESH"
     },
     "INDPRO": {
-      "age_days": 57,
+      "age_days": 61,
       "coverage_note": null,
       "last_observation": "2026-10-01",
       "max_age_days": 75,
-      "payload_sha256": "d5b56fe74bf52906306bf4315dd73efca7be2a973dd8e677c2555d7c6c271d9b",
+      "payload_sha256": "2477ba21bde4b4568dca3eb8e5da87a2bf9c19bca4d08841308a69f0543a5062",
       "release_date": null,
       "retrieval_error": null,
       "retrieval_status": "LIVE",
       "status": "FRESH"
     },
     "NFCI": {
-      "age_days": 7,
+      "age_days": 11,
       "coverage_note": null,
       "last_observation": "2026-11-20",
       "max_age_days": 14,
-      "payload_sha256": "f8ca563ce717d62b02abf7c645f8cfbcfdd3a498db6fe55b2cf063131530bab2",
+      "payload_sha256": "6b1196bb43cbcf95f5321e22ad06739989fa95730db86cd5de804d807234e240",
       "release_date": null,
       "retrieval_error": null,
       "retrieval_status": "LIVE",
       "status": "FRESH"
     },
     "PAYEMS": {
-      "age_days": 57,
+      "age_days": 61,
       "coverage_note": null,
       "last_observation": "2026-10-01",
       "max_age_days": 75,
-      "payload_sha256": "62fdb972c2d2fadde0de01c140e84cdf0844f96fdbc63bbe26e4ac3c95cd5b2a",
+      "payload_sha256": "2313a07337b5ce65cf89ef6f2302a6b760e269c0bc91aa545aef0b80f756d787",
       "release_date": null,
       "retrieval_error": null,
       "retrieval_status": "LIVE",
       "status": "FRESH"
     },
     "PCEC96": {
-      "age_days": 57,
+      "age_days": 61,
       "coverage_note": null,
       "last_observation": "2026-10-01",
       "max_age_days": 85,
@@ -193,7 +193,7 @@
       "status": "FRESH"
     },
     "PERMIT": {
-      "age_days": 57,
+      "age_days": 61,
       "coverage_note": null,
       "last_observation": "2026-10-01",
       "max_age_days": 85,
@@ -204,73 +204,73 @@
       "status": "FRESH"
     },
     "SAHMREALTIME": {
-      "age_days": 57,
+      "age_days": 61,
       "coverage_note": null,
       "last_observation": "2026-10-01",
       "max_age_days": 75,
-      "payload_sha256": "d6d86a82d6cccb8faa9ed5b7ca1db86b30f647cc80f05be9bd239d9251be0035",
+      "payload_sha256": "d70cbc5bb4932b0e3c8eee8d780e86469bd8dc060509e2cca84561a6c27a554e",
       "release_date": null,
       "retrieval_error": null,
       "retrieval_status": "LIVE",
       "status": "FRESH"
     },
     "STLFSI4": {
-      "age_days": 7,
+      "age_days": 11,
       "coverage_note": null,
       "last_observation": "2026-11-20",
       "max_age_days": 14,
-      "payload_sha256": "317064e706869bebe0e9228031c6600d21048f2d5a02272801835ba0b1478c2c",
+      "payload_sha256": "cd9bfea913004e20c74578eda94b2381b20034a95eb4d353c073bb2b4488891b",
       "release_date": null,
       "retrieval_error": null,
       "retrieval_status": "LIVE",
       "status": "FRESH"
     },
     "T10Y3M": {
-      "age_days": 0,
+      "age_days": 1,
       "coverage_note": null,
-      "last_observation": "2026-11-27",
+      "last_observation": "2026-11-30",
       "max_age_days": 7,
-      "payload_sha256": "93b3fc6ca156f7d84cb72f6006e666fd5ae37c2eb8b5ce696b8d91410391e372",
+      "payload_sha256": "60eb5d8b3739bb5c21d6245d3c646c5ced7b24bc4e16059b470192c1bb88323d",
       "release_date": null,
       "retrieval_error": null,
       "retrieval_status": "LIVE",
       "status": "FRESH"
     },
     "T10YIE": {
-      "age_days": 0,
+      "age_days": 1,
       "coverage_note": null,
-      "last_observation": "2026-11-27",
+      "last_observation": "2026-11-30",
       "max_age_days": 7,
-      "payload_sha256": "789da643f0089ba187a64008e126e1253f4541186cfabc7869c7bc521cede899",
+      "payload_sha256": "b952460ad62aa4a26af5de179298c17ef329718493087205938bfdf2e3d9acd8",
       "release_date": null,
       "retrieval_error": null,
       "retrieval_status": "LIVE",
       "status": "FRESH"
     },
     "UNRATE": {
-      "age_days": 57,
+      "age_days": 61,
       "coverage_note": null,
       "last_observation": "2026-10-01",
       "max_age_days": 75,
-      "payload_sha256": "0f0c51a1f84b9a2a0810e5ad36435cfa1e6fe873cde8aa16483b7208ace1dd70",
+      "payload_sha256": "40b3ff9d82d6a36ea68b2b4deccb6e8d873765232284d9ba7f89db4103c72e99",
       "release_date": null,
       "retrieval_error": null,
       "retrieval_status": "LIVE",
       "status": "FRESH"
     },
     "USREC": {
-      "age_days": 57,
+      "age_days": 61,
       "coverage_note": null,
       "last_observation": "2026-10-01",
       "max_age_days": 90,
-      "payload_sha256": "a6c816bf80669055ffa3418dfa2e936212cdadc329c2767ebfdacbf7c2f9602a",
+      "payload_sha256": "87da5001282962a6d94233f72d7d36c7536fbe7a24ac0bd55691c881cdafdddc",
       "release_date": null,
       "retrieval_error": null,
       "retrieval_status": "LIVE",
       "status": "FRESH"
     },
     "W875RX1": {
-      "age_days": 57,
+      "age_days": 61,
       "coverage_note": null,
       "last_observation": "2026-10-01",
       "max_age_days": 85,
@@ -292,8 +292,8 @@
   "metrics": {
     "activity_available_count": 4.0,
     "activity_contracting_count": 1.0,
-    "baa_20d_change": 0.16,
-    "baa_spread": 1.61,
+    "baa_20d_change": 0.13,
+    "baa_spread": 1.56,
     "breakeven_20d_change": -0.23,
     "cfnai_ma3": -0.05,
     "claims_ratio": 0.003841,
@@ -304,13 +304,13 @@
     "credit_primary_elevated": 0.0,
     "credit_primary_severe": 0.0,
     "housing_starts_yoy": -0.007582,
-    "hy_20d_change": 0.42,
-    "hy_oas": 3.72,
+    "hy_20d_change": 0.54,
+    "hy_oas": 3.68,
     "nfci": -0.444,
     "oil_3m_change": -0.055038,
     "payroll_3m_average_k": 75.0,
     "permits_yoy": -0.082744,
-    "real_yield_20d_change": 0.09,
+    "real_yield_20d_change": 0.12,
     "sahm": 0.0,
     "stlfsi": -0.0697,
     "unemployment_rate": 4.1,
@@ -323,12 +323,12 @@
   "ruleset_version": "0.1.1-provisional",
   "series_latest": {
     "BAA10Y": {
-      "observation_date": "2026-11-24",
-      "value": 1.61
+      "observation_date": "2026-11-27",
+      "value": 1.56
     },
     "BAMLH0A0HYM2": {
-      "observation_date": "2026-11-26",
-      "value": 3.77
+      "observation_date": "2026-11-27",
+      "value": 3.68
     },
     "CCSA": {
       "observation_date": "2026-11-14",
@@ -347,16 +347,16 @@
       "value": 82.24
     },
     "DFII10": {
-      "observation_date": "2026-11-25",
-      "value": 2.73
+      "observation_date": "2026-11-27",
+      "value": 2.79
     },
     "DGS10": {
-      "observation_date": "2026-11-25",
-      "value": 4.85
+      "observation_date": "2026-11-27",
+      "value": 4.94
     },
     "DGS3MO": {
-      "observation_date": "2026-11-25",
-      "value": 4.34
+      "observation_date": "2026-11-27",
+      "value": 4.35
     },
     "HOUST": {
       "observation_date": "2026-10-01",
@@ -395,11 +395,11 @@
       "value": -0.0697
     },
     "T10Y3M": {
-      "observation_date": "2026-11-27",
-      "value": 0.59
+      "observation_date": "2026-11-30",
+      "value": 0.61
     },
     "T10YIE": {
-      "observation_date": "2026-11-27",
+      "observation_date": "2026-11-30",
       "value": 2.15
     },
     "UNRATE": {
