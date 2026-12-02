@@ -1,6 +1,6 @@
 # Deterministic U.S. Recession Monitor
 
-**As of:** 2026-12-01  
+**As of:** 2026-12-02  
 **Ruleset:** `0.1.1-provisional`  
 **Overall state:** **GREEN**
 **Alert required:** **NO** (NO_MATERIAL_ESCALATION)
@@ -36,14 +36,14 @@
 - Pattern: **FLATTENING**
 - 10y-3m spread: 0.61%
 - 20-trading-day spread change: -0.19 percentage points
-- 20-trading-day 10-year change: -0.04 percentage points
-- 20-trading-day 3-month change: 0.17 percentage points
+- 20-trading-day 10-year change: -0.05 percentage points
+- 20-trading-day 3-month change: 0.14 percentage points
 
 The curve classification is contextual. It cannot independently elevate the overall state to Orange or Red. No positive spread level, including +1.0%, is itself a trigger.
 
 ## Data quality
 
-Stale or missing series: `DRCRELEXFACBS`.
+All required live series are within their configured freshness windows.
 
 `release_date` remains null unless it is supplied by an authoritative machine-readable source. Raw payloads are retained and SHA-256 hashed.
 
