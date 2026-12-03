@@ -2,8 +2,8 @@
 
 **Ruleset:** `0.1.1-provisional`  
 **Validation type:** Current-vintage pseudo-real-time backtest  
-**Coverage:** 1967-04-30 through 2026-11-30 (716 months)
-**Fully observed monthly prediction window:** through 2025-11-30 (704 months)
+**Coverage:** 1967-04-30 through 2026-12-31 (717 months)
+**Fully observed monthly prediction window:** through 2025-12-31 (705 months)
 
 ## What is being measured
 
@@ -22,14 +22,14 @@ NBER recession is active or a recession begins within the next 12 months.
 | Actual target / Engine state | Orange or Red | Green or Yellow | Total |
 |---|---:|---:|---:|
 | Target positive | 105 | 75 | 180 |
-| Target negative | 56 | 468 | 524 |
-| Total | 161 | 543 | 704 |
+| Target negative | 56 | 469 | 525 |
+| Total | 161 | 544 | 705 |
 
 | Metric | Result | Denominator |
 |---|---:|---:|
 | Monthly precision | 65.2% | 161 Orange/Red months |
 | Monthly recall | 58.3% | 180 target-positive months |
-| Monthly specificity | 89.3% | 524 target-negative months |
+| Monthly specificity | 89.3% | 525 target-negative months |
 
 No naive binomial interval is reported because adjacent monthly observations are serially dependent.
 
@@ -58,10 +58,10 @@ Orange/Red runs separated by 6 or fewer non-alert months are one episode. An obs
 | Result | Count |
 |---|---:|
 | True-positive episodes | 7 |
-| False-positive episodes | 2 |
-| Right-censored episodes | 1 |
-| Observed episode precision | 77.8% |
-| Exact 95% interval | 40.0% to 97.2% |
+| False-positive episodes | 3 |
+| Right-censored episodes | 0 |
+| Observed episode precision | 70.0% |
+| Exact 95% interval | 34.8% to 93.3% |
 
 | Episode | Start | End | Peak | Alert months | Raw runs merged | Outcome | Context | Matched recession starts |
 |---:|---|---|---|---:|---:|---|---|---|
@@ -74,7 +74,7 @@ Orange/Red runs separated by 6 or fewer non-alert months are one episode. An obs
 | 7 | 2000-08-31 | 2003-09-30 | RED | 37 | 2 | TRUE_POSITIVE | MATCHED_RECESSION | 2001-04-30 |
 | 8 | 2007-08-31 | 2010-09-30 | RED | 34 | 4 | TRUE_POSITIVE | MATCHED_RECESSION | 2008-01-31 |
 | 9 | 2019-12-31 | 2021-02-28 | RED | 10 | 3 | TRUE_POSITIVE | MATCHED_RECESSION | 2020-03-31 |
-| 10 | 2025-06-30 | 2025-11-30 | ORANGE | 4 | 2 | RIGHT_CENSORED | OUTCOME_NOT_YET_OBSERVABLE | None |
+| 10 | 2025-06-30 | 2025-11-30 | ORANGE | 4 | 2 | FALSE_POSITIVE | UNMATCHED_STRESS | None |
 
 ## Transition diagnostics
 
@@ -89,7 +89,7 @@ There were 27 raw entries into Orange/Red. Transitions are state-machine diagnos
 | GREEN | 444 |
 | ORANGE | 90 |
 | RED | 71 |
-| YELLOW | 111 |
+| YELLOW | 112 |
 
 ## Material caveats
 
