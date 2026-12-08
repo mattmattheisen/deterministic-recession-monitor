@@ -1,0 +1,18 @@
+{
+  "module": "recession_monitor.hmm",
+  "version": "0.1.0-research",
+  "status": "specification_locked",
+  "specification": "../HMM_SPECIFICATION.md",
+  "baseline": {
+    "ruleset_version": "0.1.1-provisional",
+    "ref": "refs/heads/main",
+    "commit": "b5fd2b13dee9332a490b229090cd9fedcd72eccb"
+  },
+  "state_output_field": "hmm_corroboration",
+  "decision_role": "corroboration_only",
+  "historical_data_vintage": "revised_fred_not_point_in_time",
+  "addon_credit_series": "BAA10YM",
+  "seed": 1729,
+  "restarts_per_candidate_fit": 10,
+  "walk_forward_run": null
+}

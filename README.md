@@ -83,22 +83,20 @@ The Sahm Rule 0.50 trigger and the CFNAI -0.70 historical recession guideline co
 
 ### Hidden Markov Model research
 
-Run the monthly two-state Gaussian HMM alongside the deterministic monitor:
+See [the locked specification](HMM_SPECIFICATION.md) for the baseline commit,
+data assumptions and corroboration test. Prepare a clean checkout of the
+pinned baseline, run its existing CLI offline for the chosen as-of date, and
+supply your own retained FRED monthly BAA10YM CSV. The add-on checks the
+pinned rules file hash and records the credit input hash.
 
 ```sh
-python -m pip install 'statsmodels>=0.14,<0.15'
-python -m recession_monitor.hmm_research outputs/indicator_history.csv \
-  --train-through 2019-12-31 --output /tmp/recession-hmm.csv
+python -m pip install -r requirements-hmm-research.txt
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m recession_monitor.hmm \
+  --project-root /path/to/pinned-baseline --baa10ym /path/to/BAA10YM.csv \
+  --as-of 2026-12-08 --output /tmp/recession-hmm
 ```
 
-The model uses the 12-month rise in unemployment, inverted CFNAI-MA3 and
-the Baa–Treasury spread. It standardizes and fits only on the training
-period, then exports one-sided filtered stress-state probabilities for the
-holdout alongside the existing state. The output estimates latent macro
-stress. It does not estimate a probability of an NBER recession.
-
-The repository history can contain revised observations and a partial
-month labeled at month-end. Treat this run as a retrospective diagnostic.
-Use completed months, point-in-time release vintages and repeated forward
-splits to compare warning lead time and false alarms against the existing
-monitor before using the HMM in alerts.
+The separate output directory contains the evaluation and fit diagnostics,
+monthly filtered probabilities, and a research copy of the baseline state
+file with the `hmm_corroboration` field. The active state and alerts are
+independent of this research command.
