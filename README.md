@@ -80,3 +80,25 @@ True historical reproducibility requires ALFRED vintages or a sufficiently long 
 Ruleset `0.1.1-provisional` preserves the original numerical thresholds but changes commercial real-estate delinquency to a corroboration-only credit indicator. Its quarterly, lagging reading cannot set or upgrade the credit state; it is retained as context alongside primary market and financial-condition evidence. The archived `0.1.0-provisional` outputs remain under `archive/` for exact comparison.
 
 The Sahm Rule 0.50 trigger and the CFNAI -0.70 historical recession guideline come from their published methodologies. Other thresholds are explicit hypotheses and must earn their place through validation; they are not represented as official recession definitions.
+
+### Hidden Markov Model research
+
+Run the monthly two-state Gaussian HMM alongside the deterministic monitor:
+
+```sh
+python -m pip install 'statsmodels>=0.14,<0.15'
+python -m recession_monitor.hmm_research outputs/indicator_history.csv \
+  --train-through 2019-12-31 --output /tmp/recession-hmm.csv
+```
+
+The model uses the 12-month rise in unemployment, inverted CFNAI-MA3 and
+the Baa–Treasury spread. It standardizes and fits only on the training
+period, then exports one-sided filtered stress-state probabilities for the
+holdout alongside the existing state. The output estimates latent macro
+stress. It does not estimate a probability of an NBER recession.
+
+The repository history can contain revised observations and a partial
+month labeled at month-end. Treat this run as a retrospective diagnostic.
+Use completed months, point-in-time release vintages and repeated forward
+splits to compare warning lead time and false alarms against the existing
+monitor before using the HMM in alerts.
