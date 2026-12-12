@@ -1,6 +1,6 @@
 # Deterministic U.S. Recession Monitor
 
-**As of:** 2026-12-11  
+**As of:** 2026-12-12  
 **Ruleset:** `0.1.1-provisional`  
 **Overall state:** **ORANGE**
 **Alert required:** **NO** (NO_MATERIAL_ESCALATION)
@@ -24,8 +24,8 @@
 | Initial-claims rise from 52-week low | 0.0% |
 | Contracting core activity series | 2 of 4 |
 | CFNAI-MA3 | -0.05 |
-| Baa-Treasury spread | 1.57% |
-| High-yield OAS | 3.65% |
+| Baa-Treasury spread | 1.56% |
+| High-yield OAS | 3.76% |
 | NFCI | -0.422 |
 | Permits, year over year | -12.5% |
 | Housing starts, year over year | -5.0% |
@@ -33,11 +33,11 @@
 
 ## Yield-curve decomposition
 
-- Pattern: **STABLE**
-- 10y-3m spread: 0.57%
-- 20-trading-day spread change: -0.11 percentage points
-- 20-trading-day 10-year change: -0.06 percentage points
-- 20-trading-day 3-month change: 0.08 percentage points
+- Pattern: **FLATTENING**
+- 10y-3m spread: 0.51%
+- 20-trading-day spread change: -0.27 percentage points
+- 20-trading-day 10-year change: -0.17 percentage points
+- 20-trading-day 3-month change: 0.04 percentage points
 
 The curve classification is contextual. It cannot independently elevate the overall state to Orange or Red. No positive spread level, including +1.0%, is itself a trigger.
 
