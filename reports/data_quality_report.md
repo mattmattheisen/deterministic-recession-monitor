@@ -1,6 +1,6 @@
 # Recession Monitor Data-Quality Report
 
-**As of:** 2026-12-12  
+**As of:** 2026-12-15  
 **Registry:** `0.1.1`  
 
 ## Source coverage and freshness
@@ -19,16 +19,16 @@
 | `CFNAIMA3` | activity | 1967-05-01 to 2026-10-01 | 2026-10-01 | FRESH | LIVE | 714 |
 | `PERMIT` | forward | 1960-01-01 to 2026-10-01 | 2026-10-01 | FRESH | LIVE | 802 |
 | `HOUST` | forward | 1959-01-01 to 2026-10-01 | 2026-10-01 | FRESH | LIVE | 814 |
-| `DGS10` | curve | 1962-01-02 to 2026-12-10 | 2026-12-10 | FRESH | LIVE | 16220 |
-| `DGS3MO` | curve | 1981-09-01 to 2026-12-10 | 2026-12-10 | FRESH | LIVE | 11318 |
-| `T10Y3M` | curve | 1982-01-04 to 2026-12-11 | 2026-12-11 | FRESH | LIVE | 11238 |
-| `BAA10Y` | credit | 1986-01-02 to 2026-12-10 | 2026-12-10 | FRESH | LIVE | 10235 |
-| `BAMLH0A0HYM2` | credit | 2023-12-12 to 2026-12-10 | 2026-12-10 | FRESH | LIVE | 786 |
+| `DGS10` | curve | 1962-01-02 to 2026-12-11 | 2026-12-11 | FRESH | LIVE | 16221 |
+| `DGS3MO` | curve | 1981-09-01 to 2026-12-11 | 2026-12-11 | FRESH | LIVE | 11319 |
+| `T10Y3M` | curve | 1982-01-04 to 2026-12-14 | 2026-12-14 | FRESH | LIVE | 11239 |
+| `BAA10Y` | credit | 1986-01-02 to 2026-12-11 | 2026-12-11 | FRESH | LIVE | 10236 |
+| `BAMLH0A0HYM2` | credit | 2023-12-15 to 2026-12-11 | 2026-12-11 | FRESH | LIVE | 784 |
 | `NFCI` | credit | 1971-01-08 to 2026-12-04 | 2026-12-04 | FRESH | LIVE | 2918 |
 | `STLFSI4` | credit | 1993-12-31 to 2026-12-04 | 2026-12-04 | FRESH | LIVE | 1719 |
 | `DRCRELEXFACBS` | credit | 1991-01-01 to 2026-07-01 | 2026-07-01 | FRESH | LIVE | 143 |
-| `DFII10` | shock | 2003-01-02 to 2026-12-10 | 2026-12-10 | FRESH | LIVE | 5989 |
-| `T10YIE` | shock | 2003-01-02 to 2026-12-11 | 2026-12-11 | FRESH | LIVE | 5990 |
+| `DFII10` | shock | 2003-01-02 to 2026-12-11 | 2026-12-11 | FRESH | LIVE | 5990 |
+| `T10YIE` | shock | 2003-01-02 to 2026-12-14 | 2026-12-14 | FRESH | LIVE | 5991 |
 | `DCOILWTICO` | shock | 1986-01-02 to 2026-12-08 | 2026-12-08 | FRESH | LIVE | 9561 |
 | `USREC` | validation | 1959-01-01 to 2026-11-01 | 2026-11-01 | FRESH | LIVE | 815 |
 
