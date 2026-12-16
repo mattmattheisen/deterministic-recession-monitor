@@ -1,16 +1,16 @@
 # Deterministic U.S. Recession Monitor
 
-**As of:** 2026-12-15  
+**As of:** 2026-12-16  
 **Ruleset:** `0.1.1-provisional`  
-**Overall state:** **ORANGE**
-**Alert required:** **NO** (NO_MATERIAL_ESCALATION)
+**Overall state:** **YELLOW**
+**Alert required:** **YES** (MATERIAL_ESCALATION)
 
 ## Layer states
 
 | Layer | State |
 |---|---|
 | Labor | ELEVATED |
-| Activity | ELEVATED |
+| Activity | NORMAL |
 | Credit | NORMAL |
 | Forward | ELEVATED |
 | Shock | NORMAL |
@@ -22,10 +22,10 @@
 | Sahm Rule | -0.03 pp |
 | Three-month average payroll change | 46.0 thousand |
 | Initial-claims rise from 52-week low | 0.0% |
-| Contracting core activity series | 2 of 4 |
+| Contracting core activity series | 1 of 3 |
 | CFNAI-MA3 | -0.05 |
-| Baa-Treasury spread | 1.60% |
-| High-yield OAS | 3.80% |
+| Baa-Treasury spread | 1.62% |
+| High-yield OAS | 3.85% |
 | NFCI | -0.422 |
 | Permits, year over year | -12.5% |
 | Housing starts, year over year | -5.0% |
@@ -34,16 +34,16 @@
 ## Yield-curve decomposition
 
 - Pattern: **FLATTENING**
-- 10y-3m spread: 0.47%
-- 20-trading-day spread change: -0.36 percentage points
-- 20-trading-day 10-year change: -0.27 percentage points
+- 10y-3m spread: 0.45%
+- 20-trading-day spread change: -0.33 percentage points
+- 20-trading-day 10-year change: -0.26 percentage points
 - 20-trading-day 3-month change: 0.05 percentage points
 
 The curve classification is contextual. It cannot independently elevate the overall state to Orange or Red. No positive spread level, including +1.0%, is itself a trigger.
 
 ## Data quality
 
-All required live series are within their configured freshness windows.
+Stale or missing series: `INDPRO`.
 
 `release_date` remains null unless it is supplied by an authoritative machine-readable source. Raw payloads are retained and SHA-256 hashed.
 
