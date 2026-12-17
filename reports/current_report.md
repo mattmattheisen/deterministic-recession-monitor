@@ -1,9 +1,9 @@
 # Deterministic U.S. Recession Monitor
 
-**As of:** 2026-12-16  
+**As of:** 2026-12-17  
 **Ruleset:** `0.1.1-provisional`  
 **Overall state:** **ORANGE**
-**Alert required:** **YES** (MATERIAL_ESCALATION)
+**Alert required:** **NO** (NO_MATERIAL_ESCALATION)
 
 ## Layer states
 
@@ -27,8 +27,8 @@
 | Baa-Treasury spread | 1.65% |
 | High-yield OAS | 3.91% |
 | NFCI | -0.433 |
-| Permits, year over year | -12.5% |
-| Housing starts, year over year | -5.0% |
+| Permits, year over year | -19.6% |
+| Housing starts, year over year | -13.6% |
 | Oil, three-month change | -20.0% |
 
 ## Yield-curve decomposition

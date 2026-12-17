@@ -87,10 +87,10 @@ There were 28 raw entries into Orange/Red. Transitions are state-machine diagnos
 
 | State | Months |
 |---|---:|
-| GREEN | 444 |
+| GREEN | 443 |
 | ORANGE | 91 |
 | RED | 71 |
-| YELLOW | 111 |
+| YELLOW | 112 |
 
 ## Material caveats
 

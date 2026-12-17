@@ -1,6 +1,6 @@
 # Recession Monitor Data-Quality Report
 
-**As of:** 2026-12-16  
+**As of:** 2026-12-17  
 **Registry:** `0.1.1`  
 
 ## Source coverage and freshness
@@ -10,20 +10,20 @@
 | `SAHMREALTIME` | labor | 1959-12-01 to 2026-11-01 | 2026-11-01 | FRESH | LIVE | 803 |
 | `UNRATE` | labor | 1959-01-01 to 2026-11-01 | 2026-11-01 | FRESH | LIVE | 814 |
 | `PAYEMS` | labor | 1959-01-01 to 2026-11-01 | 2026-11-01 | FRESH | LIVE | 815 |
-| `IC4WSA` | labor | 1967-01-28 to 2026-12-05 | 2026-12-05 | FRESH | LIVE | 3124 |
-| `CCSA` | labor | 1967-01-07 to 2026-11-28 | 2026-11-28 | FRESH | LIVE | 3126 |
+| `IC4WSA` | labor | 1967-01-28 to 2026-12-12 | 2026-12-12 | FRESH | LIVE | 3125 |
+| `CCSA` | labor | 1967-01-07 to 2026-12-05 | 2026-12-05 | FRESH | LIVE | 3127 |
 | `W875RX1` | activity | 1959-01-01 to 2026-10-01 | 2026-10-01 | FRESH | LIVE | 814 |
 | `PCEC96` | activity | 2007-01-01 to 2026-10-01 | 2026-10-01 | FRESH | LIVE | 238 |
 | `INDPRO` | activity | 1959-01-01 to 2026-11-01 | 2026-11-01 | FRESH | LIVE | 815 |
 | `CMRMTSPL` | activity | 1967-01-01 to 2026-09-01 | 2026-09-01 | FRESH | LIVE | 717 |
 | `CFNAIMA3` | activity | 1967-05-01 to 2026-10-01 | 2026-10-01 | FRESH | LIVE | 714 |
-| `PERMIT` | forward | 1960-01-01 to 2026-10-01 | 2026-10-01 | FRESH | LIVE | 802 |
-| `HOUST` | forward | 1959-01-01 to 2026-10-01 | 2026-10-01 | FRESH | LIVE | 814 |
+| `PERMIT` | forward | 1960-01-01 to 2026-11-01 | 2026-11-01 | FRESH | LIVE | 803 |
+| `HOUST` | forward | 1959-01-01 to 2026-11-01 | 2026-11-01 | FRESH | LIVE | 815 |
 | `DGS10` | curve | 1962-01-02 to 2026-12-15 | 2026-12-15 | FRESH | LIVE | 16223 |
 | `DGS3MO` | curve | 1981-09-01 to 2026-12-15 | 2026-12-15 | FRESH | LIVE | 11321 |
 | `T10Y3M` | curve | 1982-01-04 to 2026-12-16 | 2026-12-16 | FRESH | LIVE | 11241 |
 | `BAA10Y` | credit | 1986-01-02 to 2026-12-15 | 2026-12-15 | FRESH | LIVE | 10238 |
-| `BAMLH0A0HYM2` | credit | 2023-12-18 to 2026-12-15 | 2026-12-15 | FRESH | LIVE | 785 |
+| `BAMLH0A0HYM2` | credit | 2023-12-18 to 2026-12-16 | 2026-12-16 | FRESH | LIVE | 786 |
 | `NFCI` | credit | 1971-01-08 to 2026-12-11 | 2026-12-11 | FRESH | LIVE | 2919 |
 | `STLFSI4` | credit | 1993-12-31 to 2026-12-11 | 2026-12-11 | FRESH | LIVE | 1720 |
 | `DRCRELEXFACBS` | credit | 1991-01-01 to 2026-07-01 | 2026-07-01 | FRESH | LIVE | 143 |
