@@ -1,6 +1,6 @@
 # Deterministic U.S. Recession Monitor
 
-**As of:** 2026-12-21  
+**As of:** 2026-12-22  
 **Ruleset:** `0.1.1-provisional`  
 **Overall state:** **ORANGE**
 **Alert required:** **NO** (NO_MATERIAL_ESCALATION)

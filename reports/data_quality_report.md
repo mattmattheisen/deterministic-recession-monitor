@@ -1,6 +1,6 @@
 # Recession Monitor Data-Quality Report
 
-**As of:** 2026-12-21  
+**As of:** 2026-12-22  
 **Registry:** `0.1.1`  
 
 ## Source coverage and freshness
@@ -23,7 +23,7 @@
 | `DGS3MO` | curve | 1981-09-01 to 2026-12-18 | 2026-12-18 | FRESH | LIVE | 11324 |
 | `T10Y3M` | curve | 1982-01-04 to 2026-12-21 | 2026-12-21 | FRESH | LIVE | 11244 |
 | `BAA10Y` | credit | 1986-01-02 to 2026-12-18 | 2026-12-18 | FRESH | LIVE | 10241 |
-| `BAMLH0A0HYM2` | credit | 2023-12-22 to 2026-12-18 | 2026-12-18 | FRESH | LIVE | 784 |
+| `BAMLH0A0HYM2` | credit | 2023-12-26 to 2026-12-21 | 2026-12-21 | FRESH | LIVE | 784 |
 | `NFCI` | credit | 1971-01-08 to 2026-12-11 | 2026-12-11 | FRESH | LIVE | 2919 |
 | `STLFSI4` | credit | 1993-12-31 to 2026-12-11 | 2026-12-11 | FRESH | LIVE | 1720 |
 | `DRCRELEXFACBS` | credit | 1991-01-01 to 2026-07-01 | 2026-07-01 | FRESH | LIVE | 143 |
