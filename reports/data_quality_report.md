@@ -1,6 +1,6 @@
 # Recession Monitor Data-Quality Report
 
-**As of:** 2026-12-22  
+**As of:** 2026-12-23  
 **Registry:** `0.1.1`  
 
 ## Source coverage and freshness
@@ -12,24 +12,24 @@
 | `PAYEMS` | labor | 1959-01-01 to 2026-11-01 | 2026-11-01 | FRESH | LIVE | 815 |
 | `IC4WSA` | labor | 1967-01-28 to 2026-12-12 | 2026-12-12 | FRESH | LIVE | 3125 |
 | `CCSA` | labor | 1967-01-07 to 2026-12-05 | 2026-12-05 | FRESH | LIVE | 3127 |
-| `W875RX1` | activity | 1959-01-01 to 2026-10-01 | 2026-10-01 | FRESH | LIVE | 814 |
-| `PCEC96` | activity | 2007-01-01 to 2026-10-01 | 2026-10-01 | FRESH | LIVE | 238 |
+| `W875RX1` | activity | 1959-01-01 to 2026-11-01 | 2026-11-01 | FRESH | LIVE | 815 |
+| `PCEC96` | activity | 2007-01-01 to 2026-11-01 | 2026-11-01 | FRESH | LIVE | 239 |
 | `INDPRO` | activity | 1959-01-01 to 2026-11-01 | 2026-11-01 | FRESH | LIVE | 815 |
-| `CMRMTSPL` | activity | 1967-01-01 to 2026-09-01 | 2026-09-01 | FRESH | LIVE | 717 |
+| `CMRMTSPL` | activity | 1967-01-01 to 2026-10-01 | 2026-10-01 | FRESH | LIVE | 718 |
 | `CFNAIMA3` | activity | 1967-05-01 to 2026-11-01 | 2026-11-01 | FRESH | LIVE | 715 |
 | `PERMIT` | forward | 1960-01-01 to 2026-11-01 | 2026-11-01 | FRESH | LIVE | 803 |
 | `HOUST` | forward | 1959-01-01 to 2026-11-01 | 2026-11-01 | FRESH | LIVE | 815 |
-| `DGS10` | curve | 1962-01-02 to 2026-12-18 | 2026-12-18 | FRESH | LIVE | 16226 |
-| `DGS3MO` | curve | 1981-09-01 to 2026-12-18 | 2026-12-18 | FRESH | LIVE | 11324 |
-| `T10Y3M` | curve | 1982-01-04 to 2026-12-21 | 2026-12-21 | FRESH | LIVE | 11244 |
-| `BAA10Y` | credit | 1986-01-02 to 2026-12-18 | 2026-12-18 | FRESH | LIVE | 10241 |
-| `BAMLH0A0HYM2` | credit | 2023-12-26 to 2026-12-21 | 2026-12-21 | FRESH | LIVE | 784 |
-| `NFCI` | credit | 1971-01-08 to 2026-12-11 | 2026-12-11 | FRESH | LIVE | 2919 |
-| `STLFSI4` | credit | 1993-12-31 to 2026-12-11 | 2026-12-11 | FRESH | LIVE | 1720 |
+| `DGS10` | curve | 1962-01-02 to 2026-12-21 | 2026-12-21 | FRESH | LIVE | 16227 |
+| `DGS3MO` | curve | 1981-09-01 to 2026-12-21 | 2026-12-21 | FRESH | LIVE | 11325 |
+| `T10Y3M` | curve | 1982-01-04 to 2026-12-22 | 2026-12-22 | FRESH | LIVE | 11245 |
+| `BAA10Y` | credit | 1986-01-02 to 2026-12-21 | 2026-12-21 | FRESH | LIVE | 10242 |
+| `BAMLH0A0HYM2` | credit | 2023-12-26 to 2026-12-22 | 2026-12-22 | FRESH | LIVE | 785 |
+| `NFCI` | credit | 1971-01-08 to 2026-12-18 | 2026-12-18 | FRESH | LIVE | 2920 |
+| `STLFSI4` | credit | 1993-12-31 to 2026-12-18 | 2026-12-18 | FRESH | LIVE | 1721 |
 | `DRCRELEXFACBS` | credit | 1991-01-01 to 2026-07-01 | 2026-07-01 | FRESH | LIVE | 143 |
-| `DFII10` | shock | 2003-01-02 to 2026-12-18 | 2026-12-18 | FRESH | LIVE | 5995 |
-| `T10YIE` | shock | 2003-01-02 to 2026-12-21 | 2026-12-21 | FRESH | LIVE | 5996 |
-| `DCOILWTICO` | shock | 1986-01-02 to 2026-12-15 | 2026-12-15 | FRESH | LIVE | 9566 |
+| `DFII10` | shock | 2003-01-02 to 2026-12-21 | 2026-12-21 | FRESH | LIVE | 5996 |
+| `T10YIE` | shock | 2003-01-02 to 2026-12-22 | 2026-12-22 | FRESH | LIVE | 5997 |
+| `DCOILWTICO` | shock | 1986-01-02 to 2026-12-22 | 2026-12-22 | FRESH | LIVE | 9571 |
 | `USREC` | validation | 1959-01-01 to 2026-11-01 | 2026-11-01 | FRESH | LIVE | 815 |
 
 ## Material findings
