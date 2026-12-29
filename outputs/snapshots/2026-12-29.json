@@ -1,0 +1,422 @@
+{
+  "alert": {
+    "changes": [],
+    "previous_as_of": "2026-12-28",
+    "previous_overall_state": "YELLOW",
+    "reason": "NO_MATERIAL_ESCALATION",
+    "required": false
+  },
+  "as_of": "2026-12-29",
+  "curve": {
+    "change_20d_10y_percent": 0.1,
+    "change_20d_3m_percent": 0.15,
+    "change_20d_spread_percent": -0.05,
+    "observation_date": "2026-12-28",
+    "pattern": "STABLE",
+    "spread_percent": 0.54
+  },
+  "data_quality": {
+    "BAA10Y": {
+      "age_days": 6,
+      "coverage_note": null,
+      "last_observation": "2026-12-23",
+      "max_age_days": 7,
+      "payload_sha256": "2403473a65af95e77dd0c7daf3642ef80c86de6eeeb0911bdb1a126b03bbc8e9",
+      "release_date": null,
+      "retrieval_error": null,
+      "retrieval_status": "LIVE",
+      "status": "FRESH"
+    },
+    "BAMLH0A0HYM2": {
+      "age_days": 1,
+      "coverage_note": "FRED redistribution currently exposes a limited trailing history; not relied upon for long-history validation.",
+      "last_observation": "2026-12-28",
+      "max_age_days": 7,
+      "payload_sha256": "85e087491b0bde41344a7d78a8622246a972ad362294824bdaa4fb166dbb3db5",
+      "release_date": null,
+      "retrieval_error": null,
+      "retrieval_status": "LIVE",
+      "status": "FRESH"
+    },
+    "CCSA": {
+      "age_days": 17,
+      "coverage_note": null,
+      "last_observation": "2026-12-12",
+      "max_age_days": 21,
+      "payload_sha256": "1b04c33c4aa0bfec6cd1273d695b62a3cd79a155d41e8f66eeecab774d5b0421",
+      "release_date": null,
+      "retrieval_error": null,
+      "retrieval_status": "LIVE",
+      "status": "FRESH"
+    },
+    "CFNAIMA3": {
+      "age_days": 58,
+      "coverage_note": null,
+      "last_observation": "2026-11-01",
+      "max_age_days": 85,
+      "payload_sha256": "b7e7d9387329957ad18fc6d1b497667e3633c569278e7db698608d3b16dac66c",
+      "release_date": null,
+      "retrieval_error": null,
+      "retrieval_status": "LIVE",
+      "status": "FRESH"
+    },
+    "CMRMTSPL": {
+      "age_days": 89,
+      "coverage_note": null,
+      "last_observation": "2026-10-01",
+      "max_age_days": 120,
+      "payload_sha256": "163d80bdf7461fbd07264920512e5afdbc71e0c2ebaf0f2ba1ae83913665b105",
+      "release_date": null,
+      "retrieval_error": null,
+      "retrieval_status": "LIVE",
+      "status": "FRESH"
+    },
+    "DCOILWTICO": {
+      "age_days": 7,
+      "coverage_note": null,
+      "last_observation": "2026-12-22",
+      "max_age_days": 10,
+      "payload_sha256": "94088a6728deca64debe8edae923ac53f95fa176cf20b88d1e972e550ba8f12f",
+      "release_date": null,
+      "retrieval_error": null,
+      "retrieval_status": "LIVE",
+      "status": "FRESH"
+    },
+    "DFII10": {
+      "age_days": 1,
+      "coverage_note": null,
+      "last_observation": "2026-12-28",
+      "max_age_days": 7,
+      "payload_sha256": "bec4d8d252a2fc485c47d9e96f232e6d70c5df1b656a342e48875c09dd29bc58",
+      "release_date": null,
+      "retrieval_error": null,
+      "retrieval_status": "LIVE",
+      "status": "FRESH"
+    },
+    "DGS10": {
+      "age_days": 1,
+      "coverage_note": null,
+      "last_observation": "2026-12-28",
+      "max_age_days": 7,
+      "payload_sha256": "ca6e2468e73b3ec22c363c11cc563fec818b78845628555613e078797717b8f5",
+      "release_date": null,
+      "retrieval_error": null,
+      "retrieval_status": "LIVE",
+      "status": "FRESH"
+    },
+    "DGS3MO": {
+      "age_days": 1,
+      "coverage_note": null,
+      "last_observation": "2026-12-28",
+      "max_age_days": 7,
+      "payload_sha256": "049937436e41235d5304223d7cbb3629e4d992ef62f86784f7e36537092ed9c0",
+      "release_date": null,
+      "retrieval_error": null,
+      "retrieval_status": "LIVE",
+      "status": "FRESH"
+    },
+    "DRCRELEXFACBS": {
+      "age_days": 181,
+      "coverage_note": null,
+      "last_observation": "2026-07-01",
+      "max_age_days": 190,
+      "payload_sha256": "530bdca4d6241480b26a8e58cc5e6fcd58db5649eea8d84a70e89c4c52e85b8e",
+      "release_date": null,
+      "retrieval_error": null,
+      "retrieval_status": "LIVE",
+      "status": "FRESH"
+    },
+    "HOUST": {
+      "age_days": 58,
+      "coverage_note": null,
+      "last_observation": "2026-11-01",
+      "max_age_days": 85,
+      "payload_sha256": "ba5a6948a06c212bbf431f7d7c8a1d7136a2c5d9f6eee38e90628cdf78f6477e",
+      "release_date": null,
+      "retrieval_error": null,
+      "retrieval_status": "LIVE",
+      "status": "FRESH"
+    },
+    "IC4WSA": {
+      "age_days": 10,
+      "coverage_note": null,
+      "last_observation": "2026-12-19",
+      "max_age_days": 14,
+      "payload_sha256": "37731af61a730dd3ff0848ed56bc6f5df06665648fca2418db32509339f1eee5",
+      "release_date": null,
+      "retrieval_error": null,
+      "retrieval_status": "LIVE",
+      "status": "FRESH"
+    },
+    "INDPRO": {
+      "age_days": 58,
+      "coverage_note": null,
+      "last_observation": "2026-11-01",
+      "max_age_days": 75,
+      "payload_sha256": "8d42767291237cd9530e532478caf337ee7a857bc4d13555dd7fde6d032c3853",
+      "release_date": null,
+      "retrieval_error": null,
+      "retrieval_status": "LIVE",
+      "status": "FRESH"
+    },
+    "NFCI": {
+      "age_days": 11,
+      "coverage_note": null,
+      "last_observation": "2026-12-18",
+      "max_age_days": 14,
+      "payload_sha256": "d1a0556a1cb01116a6436d04eed969a200e7f176b49eb89c2b692bfe0d415788",
+      "release_date": null,
+      "retrieval_error": null,
+      "retrieval_status": "LIVE",
+      "status": "FRESH"
+    },
+    "PAYEMS": {
+      "age_days": 58,
+      "coverage_note": null,
+      "last_observation": "2026-11-01",
+      "max_age_days": 75,
+      "payload_sha256": "b55b822538e4841507af9e3486d30ed2779d5d646d55692fd78b605d616df2f9",
+      "release_date": null,
+      "retrieval_error": null,
+      "retrieval_status": "LIVE",
+      "status": "FRESH"
+    },
+    "PCEC96": {
+      "age_days": 58,
+      "coverage_note": null,
+      "last_observation": "2026-11-01",
+      "max_age_days": 85,
+      "payload_sha256": "f7e215970b8d2758c2b55b56e3df8e2fca29c1c04a1b009200f4ed5715403c6b",
+      "release_date": null,
+      "retrieval_error": null,
+      "retrieval_status": "LIVE",
+      "status": "FRESH"
+    },
+    "PERMIT": {
+      "age_days": 58,
+      "coverage_note": null,
+      "last_observation": "2026-11-01",
+      "max_age_days": 85,
+      "payload_sha256": "81fef109977f791afcc3f4f48170e0672f5df6c97d010135e771dc1c80cae6b7",
+      "release_date": null,
+      "retrieval_error": null,
+      "retrieval_status": "LIVE",
+      "status": "FRESH"
+    },
+    "SAHMREALTIME": {
+      "age_days": 58,
+      "coverage_note": null,
+      "last_observation": "2026-11-01",
+      "max_age_days": 75,
+      "payload_sha256": "8ec91038e18402393574cff0adaaa0e8658cda02c6fd86971cdfae0c40df6dcb",
+      "release_date": null,
+      "retrieval_error": null,
+      "retrieval_status": "LIVE",
+      "status": "FRESH"
+    },
+    "STLFSI4": {
+      "age_days": 11,
+      "coverage_note": null,
+      "last_observation": "2026-12-18",
+      "max_age_days": 14,
+      "payload_sha256": "e2bacb44c8ba9ca51dbc565322d0e168cd456a594ecf8039df7570ff9f2ca90d",
+      "release_date": null,
+      "retrieval_error": null,
+      "retrieval_status": "LIVE",
+      "status": "FRESH"
+    },
+    "T10Y3M": {
+      "age_days": 1,
+      "coverage_note": null,
+      "last_observation": "2026-12-28",
+      "max_age_days": 7,
+      "payload_sha256": "36e7a3e3b9d479c05b1ea8b73c659eaa5cb78604a861c96fbcda26945b92ec19",
+      "release_date": null,
+      "retrieval_error": null,
+      "retrieval_status": "LIVE",
+      "status": "FRESH"
+    },
+    "T10YIE": {
+      "age_days": 1,
+      "coverage_note": null,
+      "last_observation": "2026-12-28",
+      "max_age_days": 7,
+      "payload_sha256": "a874a0e37e8fc86ec7a19843b47ed737c22b4b33fb9bdecf0c78195232b031dc",
+      "release_date": null,
+      "retrieval_error": null,
+      "retrieval_status": "LIVE",
+      "status": "FRESH"
+    },
+    "UNRATE": {
+      "age_days": 58,
+      "coverage_note": null,
+      "last_observation": "2026-11-01",
+      "max_age_days": 75,
+      "payload_sha256": "d712547b17904b4b09f26a28f3dd158280196e8a693eb18fae386946b424235c",
+      "release_date": null,
+      "retrieval_error": null,
+      "retrieval_status": "LIVE",
+      "status": "FRESH"
+    },
+    "USREC": {
+      "age_days": 58,
+      "coverage_note": null,
+      "last_observation": "2026-11-01",
+      "max_age_days": 90,
+      "payload_sha256": "29ecc8211491a0f0dff5f7d9bbc464617ad5e721710777b0ad8e746012ff26f3",
+      "release_date": null,
+      "retrieval_error": null,
+      "retrieval_status": "LIVE",
+      "status": "FRESH"
+    },
+    "W875RX1": {
+      "age_days": 58,
+      "coverage_note": null,
+      "last_observation": "2026-11-01",
+      "max_age_days": 85,
+      "payload_sha256": "23556a6b1f3dacea6064af3f3ced287f4b9e69fd4b3cd7677d596f07e1c25868",
+      "release_date": null,
+      "retrieval_error": null,
+      "retrieval_status": "LIVE",
+      "status": "FRESH"
+    }
+  },
+  "determinism": "Same raw payloads and ruleset version produce the same output.",
+  "layers": {
+    "activity": "NORMAL",
+    "credit": "NORMAL",
+    "forward": "ELEVATED",
+    "labor": "ELEVATED",
+    "shock": "NORMAL"
+  },
+  "metrics": {
+    "activity_available_count": 4.0,
+    "activity_contracting_count": 1.0,
+    "baa_20d_change": -0.03,
+    "baa_spread": 1.58,
+    "breakeven_20d_change": 0.02,
+    "cfnai_ma3": -0.05,
+    "claims_ratio": 0.0,
+    "cre_corroborates_credit": 0.0,
+    "cre_delinquency": 1.48,
+    "cre_delinquency_elevated_flag": 0.0,
+    "cre_delinquency_severe_flag": 0.0,
+    "credit_primary_elevated": 0.0,
+    "credit_primary_severe": 0.0,
+    "housing_starts_yoy": -0.135704,
+    "hy_20d_change": -0.17,
+    "hy_oas": 3.55,
+    "nfci": -0.438,
+    "oil_3m_change": -0.108459,
+    "payroll_3m_average_k": 46.0,
+    "permits_yoy": -0.180837,
+    "real_yield_20d_change": 0.08,
+    "sahm": -0.03,
+    "stlfsi": -0.2358,
+    "unemployment_rate": 4.0,
+    "unemployment_rise_12m": 0.0
+  },
+  "overall_rank": 1,
+  "overall_state": "YELLOW",
+  "registry_version": "0.1.1",
+  "release_date_policy": "release_date remains null unless supplied by an authoritative machine-readable source.",
+  "ruleset_version": "0.1.1-provisional",
+  "series_latest": {
+    "BAA10Y": {
+      "observation_date": "2026-12-23",
+      "value": 1.58
+    },
+    "BAMLH0A0HYM2": {
+      "observation_date": "2026-12-28",
+      "value": 3.52
+    },
+    "CCSA": {
+      "observation_date": "2026-12-12",
+      "value": 1652000.0
+    },
+    "CFNAIMA3": {
+      "observation_date": "2026-11-01",
+      "value": -0.05
+    },
+    "CMRMTSPL": {
+      "observation_date": "2026-10-01",
+      "value": 1609979.0
+    },
+    "DCOILWTICO": {
+      "observation_date": "2026-12-22",
+      "value": 86.64
+    },
+    "DFII10": {
+      "observation_date": "2026-12-28",
+      "value": 2.87
+    },
+    "DGS10": {
+      "observation_date": "2026-12-28",
+      "value": 5.04
+    },
+    "DGS3MO": {
+      "observation_date": "2026-12-28",
+      "value": 4.5
+    },
+    "DRCRELEXFACBS": {
+      "observation_date": "2026-07-01",
+      "value": 1.48
+    },
+    "HOUST": {
+      "observation_date": "2026-11-01",
+      "value": 1191.0
+    },
+    "IC4WSA": {
+      "observation_date": "2026-12-19",
+      "value": 184500.0
+    },
+    "INDPRO": {
+      "observation_date": "2026-11-01",
+      "value": 102.2902
+    },
+    "NFCI": {
+      "observation_date": "2026-12-18",
+      "value": -0.438
+    },
+    "PAYEMS": {
+      "observation_date": "2026-11-01",
+      "value": 159209.0
+    },
+    "PCEC96": {
+      "observation_date": "2026-11-01",
+      "value": 17037.7
+    },
+    "PERMIT": {
+      "observation_date": "2026-11-01",
+      "value": 1214.0
+    },
+    "SAHMREALTIME": {
+      "observation_date": "2026-11-01",
+      "value": -0.03
+    },
+    "STLFSI4": {
+      "observation_date": "2026-12-18",
+      "value": -0.2358
+    },
+    "T10Y3M": {
+      "observation_date": "2026-12-28",
+      "value": 0.54
+    },
+    "T10YIE": {
+      "observation_date": "2026-12-28",
+      "value": 2.17
+    },
+    "UNRATE": {
+      "observation_date": "2026-11-01",
+      "value": 4.0
+    },
+    "USREC": {
+      "observation_date": "2026-11-01",
+      "value": 0.0
+    },
+    "W875RX1": {
+      "observation_date": "2026-11-01",
+      "value": 17120.1
+    }
+  }
+}
