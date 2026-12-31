@@ -1,6 +1,6 @@
 # Deterministic U.S. Recession Monitor
 
-**As of:** 2026-12-30  
+**As of:** 2026-12-31  
 **Ruleset:** `0.1.1-provisional`  
 **Overall state:** **YELLOW**
 **Alert required:** **NO** (NO_MATERIAL_ESCALATION)
@@ -21,7 +21,7 @@
 |---|---:|
 | Sahm Rule | -0.03 pp |
 | Three-month average payroll change | 46.0 thousand |
-| Initial-claims rise from 52-week low | 0.0% |
+| Initial-claims rise from 52-week low | 0.9% |
 | Contracting core activity series | 1 of 4 |
 | CFNAI-MA3 | -0.05 |
 | Baa-Treasury spread | 1.57% |
